@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    :root {
+      --color: skyblue;
+    }
+
+    a {
+      color: #000;
+      text-decoration: none;
+      list-style: none;
+    }
+
+    .box {
+      width: 500px;
+      height: 500px;
+      background-color: #fff;
+      border: 1px solid var(--color);
+      text-align: center;
+      /* 文字垂直居中 */
+      line-height: 500px;
+      font-size: 40px;
+    }
+
+    .nav {
+      --fz: 30px;
+    }
+
+    .nav a:hover {
+      color: var(--color);
+      font-size: var(--fz);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">文字简介</div>
+  <div class="nav">
+    <div class="nav">
+      <ul>
+        <li><a href="#">首页</a></li>
+        <li><a href="#">关于我们</a></li>
+        <li><a href="#">联系我们</a></li>
+      </ul>
+    </div>
+</body>
+
+</html>

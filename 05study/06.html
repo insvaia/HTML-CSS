@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    ul,
+    ol {
+      list-style: none;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(to bottom, #577ad4, #ad3d88);
+    }
+
+    .nav {
+      width: 250px;
+      height: 50px;
+      background-color: #fff;
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 100;
+      line-height: 50px;
+    }
+
+    .toggle {
+      width: 100%;
+      cursor: pointer;
+      color: skyblue;
+      padding-left: 20px;
+    }
+
+    ul {
+      position: relative;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+    }
+
+    ul li {
+      height: 50px;
+      line-height: 50px;
+      padding-left: 20px;
+      background-color: #fff;
+      color: #000;
+      position: relative;
+      opacity: 0;
+      transform: translateX(-250px);
+      transition: all 0.5s calc(0.1s * var(--i));
+    }
+
+    ul li:hover {
+      background-color: #ebe7e7;
+    }
+
+    .nav:hover ul li {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="toggle">菜单</div>
+    <ul>
+      <li style="--i:0;">主页</li>
+      <li style="--i:1;">关于我们</li>
+      <li style="--i:2;">售后服务</li>
+      <li style="--i:3;">产品介绍</li>
+      <li style="--i:4;">联系我们</li>
+    </ul>
+  </div>
+</body>
+
+</html>
